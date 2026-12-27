@@ -1,4 +1,4 @@
-# Hi, I'm santosh23i 👋
+# Hi, I'm santosh 👋
 
 ### Building Software | Exploring Security | Learning by Doing
 
